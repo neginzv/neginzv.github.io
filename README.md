@@ -44,7 +44,7 @@ Projects are organised as nested panels, routed by URL hash:
 ```
 #projects              index of all categories
   #photography         → #people-cities, #observations, #black-and-white
-  #image-experiments   → #fractured-contact
+  #image-experiments   → #fractured-contact, #residue
   #performance         → #music-performance, #conceptual-performance
   #installation        → #ask-the-mirror
   #mixed-media

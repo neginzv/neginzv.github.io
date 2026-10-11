@@ -876,6 +876,13 @@ main{
   height:auto;
   background:var(--paper-warm);
 }
+/* upright plates would run several screens tall at full column width;
+   cap them at the viewport so each one can be seen whole */
+.plates--portrait .plate img{
+  width:auto;
+  max-width:100%;
+  max-height:min(88vh,60rem);
+}
 .plate figcaption{
   margin-top:.7rem;
   font-size:.75rem;
