@@ -470,6 +470,8 @@ main{
   letter-spacing:.06em;
   color:var(--muted);
 }
+.gig__where a{ border-bottom:1px solid var(--rule); }
+.gig__where a:hover{ border-color:var(--accent); color:var(--accent); }
 .gig__text{
   margin:.85rem 0 0;
   max-width:38rem;
